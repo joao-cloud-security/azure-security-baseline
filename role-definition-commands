@@ -1,0 +1,5 @@
+az role definition create --role-definition <role-definition-file>
+
+az role definition update --role-definition <role-definition-file>
+
+az role definition delete --name <role-definition-name>
